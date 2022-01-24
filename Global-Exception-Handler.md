@@ -9,7 +9,6 @@ The benefit of implementing global exception handling is that you need to implem
 
 So, we need to configure _UseCustomExceptionHandler_ inside configure() of Program.cs file.
 
-![Exception1](https://user-images.githubusercontent.com/80381121/136019424-1cef9c6c-db06-41cc-a76d-2f8317c31e03.png)
 
 ```bash
 app.UseCustomExceptionHandler();
