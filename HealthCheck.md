@@ -83,24 +83,22 @@ public static class HealthcheckExtensionRegistration
 
 Now we need to configure *AddHealthcheckExtensionService* to service in Program.cs class. Please refer to the below snippet which is required to set up HealthChecks UI.
 
-![HealthCheck1](https://user-images.githubusercontent.com/80381121/131675764-590c4146-2561-4a73-9387-a833b4b218a3.png)
 ```bash
 services.AddHealthcheckExtensionService(Configuration);
 ```
 
 
 By default HealthChecks returns a simple Status Code (200 or 503) without the HealthReport data. If you want that HealthCheck-UI shows the HealthReport data from your HealthCheck you can enable it adding an specific ResponseWriter.
-![HealthCheck2](https://user-images.githubusercontent.com/80381121/131675779-a3587c63-9a46-4d82-9594-ed9e01a27795.png)
+
 ```bash
-app.UseEndpoints(endpoints =>
-            {
-                endpoints.MapHealthChecks("/healthz", new HealthCheckOptions
-                {
-                    Predicate = _ => true,
-                    ResponseWriter = UIResponseWriter.WriteHealthCheckUIResponse
-                });
-                endpoints.MapHealthChecksUI();
-            });
+app.MapHealthChecks("/healthz", new HealthCheckOptions
+{
+    Predicate = _ => true,
+    ResponseWriter = UIResponseWriter.WriteHealthCheckUIResponse
+});
+
+//map healthcheck ui endpoing - default is /healthchecks-ui/
+app.MapHealthChecksUI();
 ```
 
 ### Demo
