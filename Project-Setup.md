@@ -2,9 +2,9 @@
 
 Create a project template **Neosoft Clean Architecture 6.0** using CLI and the command for the same is as shown below,
 
- `dotnet new --install Neosoft.Technologies.Templates6.0`
+    dotnet new --install Neosoft.Technologies.Templates6.0
 
-  ![Template6 0](https://user-images.githubusercontent.com/87525401/150730745-6d4dcc6d-9d52-46f4-a6d9-3524d33ce8ce.PNG)
+![Template6 0](https://user-images.githubusercontent.com/87525401/150730745-6d4dcc6d-9d52-46f4-a6d9-3524d33ce8ce.PNG)
 
 
 The template is successfully installed.
