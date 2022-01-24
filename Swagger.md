@@ -64,6 +64,24 @@ services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>(
 builder.Services.AddSwaggerGen();
 ```
 
+```bash
+app.UseSwagger();
+
+// Enable middleware to serve swagger-ui (HTML, JS, CSS, etc.),  
+// specifying the Swagger JSON endpoint.  
+IApiVersionDescriptionProvider provider = app.Services.GetRequiredService<IApiVersionDescriptionProvider>();
+
+app.UseSwaggerUI(
+options =>
+{
+                // build a swagger endpoint for each discovered API version  
+    foreach (var description in provider.ApiVersionDescriptions)
+    {
+        options.SwaggerEndpoint($"/swagger/{description.GroupName}/swagger.json", description.GroupName.ToUpperInvariant());
+    }
+});
+```
+
 
 
 Swagger UI Page will look like as below, 
