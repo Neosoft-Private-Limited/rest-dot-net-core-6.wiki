@@ -68,7 +68,8 @@ To set up up Role specific restrictions we can use the Roles parameter as shown 
 [Authorize(Roles = "Administrator")]
 ```
 
-To enable the Authorization on our project we need to add the code snippet below in our **Program.cs** under configure method.
+To enable the Authorization on our project we need to add the code snippet below in our **Program.cs**
 
-![Authorization1](https://user-images.githubusercontent.com/80381121/136145231-c8ff5628-0b75-4cf3-bfb8-cbcff794dceb.png)
-
+```bash
+app.UseAuthorization();
+```
