@@ -10,8 +10,7 @@
 ###  [Flow of Control](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Flow-of-Control)
 
 
-### [Module/Features](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/VSIX-Setup)
-*  [VSIX](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/VSIX-Setup)
+### [Module/Features](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Project-Setup)
 *  [Project Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Project-Setup)
 *  [DB-Setup](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Database-Setup)
 *  [Swagger](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Swagger)
