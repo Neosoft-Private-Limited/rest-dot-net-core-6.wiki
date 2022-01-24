@@ -47,52 +47,19 @@ Navigate to appsettings.json and update the settings for the sinks. E.g. the Log
 
 Now, we will need to configure Serilog at the entry point of our Application, ie, the Program.cs file. Navigate to Program.cs and make the following changes,
 
-![Logger1](https://user-images.githubusercontent.com/80381121/131789383-6878e9b6-cfa4-4825-99c3-e8e9fa165f61.png)
 
-![Logger2](https://user-images.githubusercontent.com/80381121/131789390-ba001c47-5ec6-44bf-823f-93f097d73ecb.png)
 
 ```bash
-public class Program
-    {
-        public async static Task Main(string[] args)
-        {
-            var environment = Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT");
-            var configuration = new ConfigurationBuilder()
-                .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
-                .AddJsonFile(
-                    $"appsettings.{Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT")}.json",
-                    optional: true)
-                .Build();
+IConfiguration configurationBuilder = new ConfigurationBuilder()
+    .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
+    .AddJsonFile(
+        $"appsettings.{Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT")}.json",
+        optional: true)
+    .Build();
 
-            Log.Logger = new LoggerConfiguration()
-                .ReadFrom.Configuration(configuration)
-                .CreateLogger();
-
-            var host = CreateHostBuilder(args).Build();
-
-            using (var scope = host.Services.CreateScope())
-            {
-                var services = scope.ServiceProvider;
-                var loggerFactory = services.GetRequiredService<ILoggerFactory>();
-
-                try
-                {
-                    var userManager = services.GetRequiredService<UserManager<ApplicationUser>>();
-
-                    await Identity.Seed.UserCreator.SeedAsync(userManager);
-                    Log.Information("Application Starting");
-                }
-                catch (Exception ex)
-                {
-                    Log.Warning(ex, "An error occured while starting the application");
-                }
-            }
-
-            host.Run();
-        }
-
-        
-    }
+Log.Logger = new LoggerConfiguration()
+    .ReadFrom.Configuration(configurationBuilder)
+    .CreateLogger();
 ```
 
 
