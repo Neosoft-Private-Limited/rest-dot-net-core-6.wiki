@@ -81,7 +81,7 @@ public static class HealthcheckExtensionRegistration
 ```
 
 
-Now we need to configure *AddHealthcheckExtensionService* to service in Startup.cs class. Please refer to the below snippet which is required to set up HealthChecks UI.
+Now we need to configure *AddHealthcheckExtensionService* to service in Program.cs class. Please refer to the below snippet which is required to set up HealthChecks UI.
 
 ![HealthCheck1](https://user-images.githubusercontent.com/80381121/131675764-590c4146-2561-4a73-9387-a833b4b218a3.png)
 ```bash

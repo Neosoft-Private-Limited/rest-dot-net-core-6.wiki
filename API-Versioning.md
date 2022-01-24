@@ -32,7 +32,7 @@ public static void AddSwaggerVersionedApiExplorer(this IServiceCollection servic
 
 ```
 
-Setting up the versioning is in Startup.cs file.
+Setting up the versioning is in Program.cs file.
 
 ![Versioning1](https://user-images.githubusercontent.com/80381121/131978375-68e2005f-1ff0-4b81-907d-343e081612d5.png)
 
@@ -97,7 +97,7 @@ public class SwaggerDefaultValues : IOperationFilter
 ```
 
 
-Then we need to tell Swashbuckle about it, navigate to startup.cs file and make changes as shown below,
+Then we need to tell Swashbuckle about it, navigate to Program.cs file and make changes as shown below,
 
 ![Versioning2](https://user-images.githubusercontent.com/80381121/131978400-0c51daf3-b20b-4a71-a2b8-efa91f5b1af4.png)
 

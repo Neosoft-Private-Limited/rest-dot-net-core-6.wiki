@@ -5,9 +5,9 @@
 The benefit of implementing global exception handling is that you need to implement in at _one place_. Any exception occurs in your application will be handled, even when you add new controllers or new methods.
 
 ### Code Snippet
-**_Custom Global Exception Handling Middleware_** is a piece of code that can be configured as a middleware in the ASP.NET Core pipeline which contains our custom error handling logics. There are a variety of exceptions that can be caught by this pipeline. This when configured in the Configure method of the **startup** class adds a middleware to the pipeline of the application that will catch any exceptions in and out of the application.
+**_Custom Global Exception Handling Middleware_** is a piece of code that can be configured as a middleware in the ASP.NET Core pipeline which contains our custom error handling logics. There are a variety of exceptions that can be caught by this pipeline. This when configured in the Configure method of the **Program** class adds a middleware to the pipeline of the application that will catch any exceptions in and out of the application.
 
-So, we need to configure _UseCustomExceptionHandler_ inside configure() of Startup.cs file.
+So, we need to configure _UseCustomExceptionHandler_ inside configure() of Program.cs file.
 
 ![Exception1](https://user-images.githubusercontent.com/80381121/136019424-1cef9c6c-db06-41cc-a76d-2f8317c31e03.png)
 
