@@ -219,7 +219,6 @@ public static class IdentityServiceExtensions
 
 To enable the Authentication on our project we need to add the code snippet below in our Program.cs under configure method.
 
-![Authentication1](https://user-images.githubusercontent.com/80381121/132170410-8cf684a9-62c1-4dc3-a42e-8684d07584d7.png)
 
 ```bash
 app.UseAuthentication();
