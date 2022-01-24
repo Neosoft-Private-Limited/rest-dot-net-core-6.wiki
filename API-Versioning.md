@@ -34,8 +34,6 @@ public static void AddSwaggerVersionedApiExplorer(this IServiceCollection servic
 
 Setting up the versioning is in Program.cs file.
 
-![Versioning1](https://user-images.githubusercontent.com/80381121/131978375-68e2005f-1ff0-4b81-907d-343e081612d5.png)
-
 ```bash
 app.UseSwagger();
 app.UseSwaggerUI(
@@ -51,13 +49,7 @@ app.UseSwaggerUI(
 The next changes ensure that we have swagger doc pages created. For that let’s create a helper class that’ll get used later on.
 
 ```bash
- public void Configure(SwaggerGenOptions options)
-   {
-      foreach (var description in _provider.ApiVersionDescriptions)
-       {
-          options.SwaggerDoc(description.GroupName, CreateInfoForApiVersion(description));
-       }
-   }
+ IApiVersionDescriptionProvider provider = app.Services.GetRequiredService<IApiVersionDescriptionProvider>();
 ```
 
 The next task is to tell Swagger how to differentiate one version of a controller apart from another. For that we must create a **convention**.
@@ -98,8 +90,6 @@ public class SwaggerDefaultValues : IOperationFilter
 
 
 Then we need to tell Swashbuckle about it, navigate to Program.cs file and make changes as shown below,
-
-![Versioning2](https://user-images.githubusercontent.com/80381121/131978400-0c51daf3-b20b-4a71-a2b8-efa91f5b1af4.png)
 
 ```bash
 services.AddSwaggerGen(options => options.OperationFilter<SwaggerDefaultValues>());
