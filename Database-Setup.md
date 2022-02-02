@@ -15,14 +15,12 @@ First of all we need to add _Connection Strings_ in **secrets.json** file. For t
 ![DB_SetupSecret](https://user-images.githubusercontent.com/87525401/150757669-95681b75-3158-4a18-89a5-36517f95d90e.PNG)
 
 ```bash
-{
-	"ConnectionStrings": {
-		"GloboTicketTicketManagementConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=GloboTicketTicketManagementDb2;Trusted_Connection=True;",
-		"GloboTicketIdentityConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=GloboTicketIdentityDb;Trusted_Connection=True;",
-		"GloboTicketHealthCheckConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=HealtchCheck;Trusted_Connection=True;",
-		"KeyValue": "MAKV2SPBNI99212"
-	}
-}
+"ConnectionStrings": {
+    "ApplicationConnectionString": "Server=DESKTOP-DJ09U91\\SQLEXPRESS01;Database=cleanDemo.ApplicationDb;Trusted_Connection=True;",
+    "IdentityConnectionString": "Server=DESKTOP-DJ09U91\\SQLEXPRESS01;Database=cleanDemo.IdentityDb;Trusted_Connection=True;", 
+    "HealthCheckConnectionString": "Server=DESKTOP-DJ09U91\\SQLEXPRESS01;Database=cleanDemo.HealtchCheckDb;Trusted_Connection=True;", 
+    "KeyValue": "MAKV2SPBNI99212"
+  }
 ```
 
 **NOTE :** _Change the Server Name with your Server Name. Also you can change the default Database name._
@@ -30,14 +28,14 @@ First of all we need to add _Connection Strings_ in **secrets.json** file. For t
 
 Run below commands in Package manager console,
 
-* To update database for _Identity_ layer set _Default project_ as **GloboTicket.TicketManagement.Identity**,
+* To update database for _Identity_ layer set _Default project_ as **rest-dot-net-core-3.1.Identity**,
 ```bash
-update-database -Context GloboTicketIdentityDbContext
+update-database -Context IdentityDbContext
 ```
 
-* To update database for _Persistance_ layer set _Default project_ as **GloboTicket.TicketManagement.Persistance**,
+* To update database for _Persistance_ layer set _Default project_ as **rest-dot-net-core-3.1.Persistence**,
 ```bash
-update-database -Context GloboTicketDbContext
+update-database -Context ApplicationDbContext
 ```
 
 ### Demo
