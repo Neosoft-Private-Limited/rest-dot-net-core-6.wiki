@@ -12,6 +12,8 @@ Create a project template **Neosoft Clean Architecture 6.0** using CLI and the c
 
 The template is successfully installed.
 
+If you want to install the specific version of this template then you can refer [this](https://www.nuget.org/packages/Neosoft.Technologies.Templates6.0/) link.
+
 ### Demo
 
 Demo video to get the clear result view of above implemented module.
