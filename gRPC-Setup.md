@@ -3,7 +3,7 @@ You can create clean architecture project with **gRPC** either by using CLI or V
 
 First We need to install **_clean architecture template_** using CLI and the command for the same is 
 
-     dotnet new --install Neosoft.Technologies.Templates::1.1.3
+     dotnet new --install Neosoft.Technologies.Templates6.0
 
   The template is successfully installed.
 
@@ -15,7 +15,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 #### By using Visual Studio 2022
 * In the visual studio select **_Neosoft Technologies Clean Architecture (Neosoft Technologies)_** template and click **next**
 
-  ![Select Template](https://user-images.githubusercontent.com/92291258/147340536-cbad4b15-bd94-461e-8647-5f6cdc8ad1db.PNG)
+  ![Template](https://user-images.githubusercontent.com/80381121/152112008-d2d07ff6-f7bf-4340-ad1b-c8a44cfd48f1.png)
 
 * Give a name to your project and click **next**
 
@@ -23,7 +23,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 * Now select **GRPC** from Communication Protocol dropdown and click **create**
 
-  ![cp](https://user-images.githubusercontent.com/42858836/147475436-56122013-9817-4fc3-a775-aa60ae6fb04a.png)
+  ![SelectDatabaseGrpcMSSQL](https://user-images.githubusercontent.com/80381121/152130172-2b7c5146-b143-4de2-8592-504ed53add64.png)
 
   Your project is created successfully.
 
