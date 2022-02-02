@@ -28,7 +28,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 * Now select **MSSQL** database from database provider dropdown and click **create**
 
-  ![SelectDatabase](https://user-images.githubusercontent.com/80381121/152112014-a2348a27-8a8a-4a4c-ba6c-04171b3fe59f.png)
+  ![SelectDatabaseMSSQL](https://user-images.githubusercontent.com/80381121/152112719-c7e92ae2-5ce3-4801-b8af-fecfa618297b.png)
 
   Your project is created successfully.
 
