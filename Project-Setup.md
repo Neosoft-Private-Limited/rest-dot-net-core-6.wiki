@@ -1,6 +1,6 @@
 ### Description
 
-You need to have Visual Studio 2022 for this project template and if you don't have Visual Studio 2022 then install [dotnet-sdk-6.0.1](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and run the project in Visual Studio Code.
+You need to have **Visual Studio 2022** for this project template and if you don't have Visual Studio 2022 then install [dotnet-sdk-6.0.1](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) and run the project in **Visual Studio Code**.
 
 
 Create a project template **Neosoft Clean Architecture 6.0** using CLI and the command for the same is as shown below,
