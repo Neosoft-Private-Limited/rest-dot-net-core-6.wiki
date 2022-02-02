@@ -35,7 +35,7 @@ Your Project is created Successfully.
 * Step 3:- Select the PGSQL Database from the Database Provider Dropdown and then click on **_Create_**.
 
 
-![Select database](https://user-images.githubusercontent.com/92291258/147340568-1095b98d-aa45-4742-86f4-d777f900cbac.PNG)
+![SelectDatabasePgSql](https://user-images.githubusercontent.com/80381121/152112715-b335454d-0a09-47b9-a4c6-79bfe46eee0d.png)
 
 
 ### Code
