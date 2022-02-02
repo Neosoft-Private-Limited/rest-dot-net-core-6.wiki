@@ -12,7 +12,7 @@ The **Secret Manager tool** stores _sensitive data (DB passwords, API Keys, and 
 
 First of all we need to add _Connection Strings_ in **secrets.json** file. For that right click on _Project API_ and go to **Manage User Secrets** and add the _ConnectionStrings_ as given below,
 
-![DB_SetupSecret](https://user-images.githubusercontent.com/87525401/150757669-95681b75-3158-4a18-89a5-36517f95d90e.PNG)
+![SecretJson](https://user-images.githubusercontent.com/80381121/152146362-70b5a022-5699-440a-9b24-89a8a665fd8d.png)
 
 ```bash
 "ConnectionStrings": {
