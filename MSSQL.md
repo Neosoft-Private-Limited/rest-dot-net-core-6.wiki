@@ -20,7 +20,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 #### By using Visual Studio 2022
 * In the visual studio select **_Neosoft Technologies Clean Architecture (Neosoft Technologies)_** template and click **next**
 
-  ![Select Template](https://user-images.githubusercontent.com/92291258/147340536-cbad4b15-bd94-461e-8647-5f6cdc8ad1db.PNG)
+  ![Template](https://user-images.githubusercontent.com/80381121/152112008-d2d07ff6-f7bf-4340-ad1b-c8a44cfd48f1.png)
 
 * Give a name to your project and click **next**
 
@@ -28,7 +28,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 * Now select **MSSQL** database from database provider dropdown and click **create**
 
-  ![Select database](https://user-images.githubusercontent.com/92291258/147340568-1095b98d-aa45-4742-86f4-d777f900cbac.PNG)
+  ![SelectDatabase](https://user-images.githubusercontent.com/80381121/152112014-a2348a27-8a8a-4a4c-ba6c-04171b3fe59f.png)
 
   Your project is created successfully.
 
