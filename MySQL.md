@@ -26,7 +26,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 * Now select **MySQL** database from database provider dropdown and click **create**
 
-  ![Select database](https://user-images.githubusercontent.com/92291258/147340568-1095b98d-aa45-4742-86f4-d777f900cbac.PNG)
+  ![SelectDatabaseMySql](https://user-images.githubusercontent.com/80381121/152112711-627fced9-42be-4c42-bd93-10f37efa4754.png)
 
   Your project is created successfully.
 
