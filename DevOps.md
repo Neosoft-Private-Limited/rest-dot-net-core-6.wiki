@@ -20,7 +20,7 @@ First of all we need to add _Connection Strings_ in **secrets.json** file. For t
 "ConnectionStrings": {
     "ApplicationConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=Demo.ApplicationDb;Trusted_Connection=True;TrustServerCertificate=true;",
     "IdentityConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=Demo.IdentityDb;Trusted_Connection=True;TrustServerCertificate=true;",
-    "HealthCheckConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=Demo.HealtchCheckDb;Trusted_Connection=True;TrustServerCertificate=true;",
+    "HealthCheckConnectionString": "Server=DESKTOP-H2TCN7P\\SQLEXPRESS;Database=Demo.HealthCheckDb;Trusted_Connection=True;TrustServerCertificate=true;",
     "KeyValue": "MAKV2SPBNI99212"
   }
 ```
