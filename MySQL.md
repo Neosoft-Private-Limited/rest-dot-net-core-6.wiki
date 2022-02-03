@@ -11,7 +11,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 #### Creating project using CLI
 * In the command prompt head over to the folder where you want to create project and enter the following command => **```dotnet new neotech-ca6.0 -db MySQL```**
 
-  ![DatabaseCLIMsSql](https://user-images.githubusercontent.com/80381121/152326554-110319c5-3e30-499f-9cb7-dd63dd297bcb.png)
+ ![DatabaseCLIMySql](https://user-images.githubusercontent.com/80381121/152332297-e234f444-7fca-4604-81c8-deb2993a074f.png)
 
   Your project is created successfully.
 
