@@ -13,7 +13,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 #### Creating project using CLI
 * In the command prompt head over to the folder where you want to create project and enter the following command => **```dotnet new neotech-ca6.0 -db MSSQL```**
 
-  ![CreateProject](https://user-images.githubusercontent.com/92291258/147346578-50362851-5545-4b1f-a002-114a0e851f24.png)
+  ![DatabaseCLIMsSql](https://user-images.githubusercontent.com/80381121/152326554-110319c5-3e30-499f-9cb7-dd63dd297bcb.png)
   
   Your project is created successfully.
 
