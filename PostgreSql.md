@@ -17,7 +17,7 @@ First we need to install **_clean architecture template_** using CLI and the com
    **```dotnet new neotech-ca6.0 -db PGSQL```**
 
 
-![PS](https://user-images.githubusercontent.com/87525401/147341020-a180bb8a-8b9c-4b9f-aafd-d8dc312c7be2.PNG)
+![DatabaseCLIPgSql](https://user-images.githubusercontent.com/80381121/152332342-82b6ff90-43d0-4a26-9ce0-1a800f4afa76.png)
 
 Your Project is created Successfully.
 
