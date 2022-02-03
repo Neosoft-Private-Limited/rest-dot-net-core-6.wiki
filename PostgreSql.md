@@ -25,7 +25,7 @@ Your Project is created Successfully.
 * Step 1:- In Visual Studio 2022, select the template **_Neosoft Technologies Clean Architecture_** and then click on **_Next_**.
 
 
-![Template](https://user-images.githubusercontent.com/80381121/152112008-d2d07ff6-f7bf-4340-ad1b-c8a44cfd48f1.png)
+![Template](https://user-images.githubusercontent.com/80381121/152287396-bf01a2bf-803b-4cba-b921-e1e39e849acb.png)
 
 * Step 2:- Give the name of your Project and then click on **_Next_**.
 
