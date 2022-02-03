@@ -15,7 +15,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 #### By using Visual Studio 2022
 * In the visual studio select **_Neosoft Technologies Clean Architecture (Neosoft Technologies)_** template and click **next**
 
-  ![Template](https://user-images.githubusercontent.com/80381121/152112008-d2d07ff6-f7bf-4340-ad1b-c8a44cfd48f1.png)
+![Template](https://user-images.githubusercontent.com/80381121/152287396-bf01a2bf-803b-4cba-b921-e1e39e849acb.png)
 
 * Give a name to your project and click **next**
 
