@@ -16,3 +16,19 @@ First We need to install **_clean architecture template_** using CLI and the com
   ![sqlite](https://user-images.githubusercontent.com/87525401/153549387-2caff4b3-e246-406d-aba1-e8ec60aa2fc7.PNG)
   
   Your project is created successfully.
+
+#### By using Visual Studio 2022
+* In the visual studio select **_Neosoft Technologies Clean Architecture (Neosoft Technologies)_** template and click **next**
+
+ ![Template](https://user-images.githubusercontent.com/80381121/152287396-bf01a2bf-803b-4cba-b921-e1e39e849acb.png)
+
+* Give a name to your project and click **next**
+
+  ![Give Project Name](https://user-images.githubusercontent.com/92291258/147340550-c0aee501-920d-44b8-b835-97de73c246c1.PNG)
+
+* Now select **SQLite** database from database provider dropdown and click **create**
+
+  ![SqliteDb](https://user-images.githubusercontent.com/87525401/153551370-57a6a492-e926-4fff-bead-1de5166a1560.PNG)
+
+
+  Your project is created successfully.
