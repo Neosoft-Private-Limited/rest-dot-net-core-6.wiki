@@ -10,6 +10,7 @@ First We need to install **_clean architecture template_** using CLI and the com
 
   The template is successfully installed.
 
+
 #### Creating project using CLI
 * In the command prompt head over to the folder where you want to create project and enter the following command => **```dotnet new neotech-ca6.0 -db sqlite```**
 
