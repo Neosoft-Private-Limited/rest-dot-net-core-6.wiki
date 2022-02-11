@@ -32,3 +32,12 @@ First We need to install **_clean architecture template_** using CLI and the com
 
 
   Your project is created successfully.
+
+### Code
+
+The changes are reflected in the following files-
+
+* **HealthCheckExtension** 
+
+  ![HealthcheckExtension](https://user-images.githubusercontent.com/87525401/153553759-658be7c5-e6d5-45a2-92c0-8130f96bc276.png)
+
