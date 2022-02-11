@@ -31,6 +31,7 @@
 * [MSSQL](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/MSSQL)
 * [MySQL](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/MySQL)
 * [PGSQL (Postgres)](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/PostgreSql)
+* [SqLite](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/SQLite)
 
 ### [Environment Configurations](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Environment-Configurations)
 
