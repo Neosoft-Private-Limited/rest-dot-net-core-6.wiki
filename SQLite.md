@@ -45,13 +45,19 @@ The changes are reflected in the following files-
   
   Respective migration files are also added.
 
- ![IdentityService](https://user-images.githubusercontent.com/87525401/153554400-7e17c220-c235-4be5-943a-36c343443cf7.png)
+  ![IdentityService](https://user-images.githubusercontent.com/87525401/153554400-7e17c220-c235-4be5-943a-36c343443cf7.png)
 
 * **PersistanceServiceRegistration**
 
   Respective migration files are also added.
 
   ![PersistenceService](https://user-images.githubusercontent.com/87525401/153554993-22c0d961-e40b-4d7c-ab93-a7363bfa5a13.png)
+
+* **DbFixture**
+
+  ![Dbfixture](https://user-images.githubusercontent.com/87525401/153555478-a53f32b5-3ea4-43c6-bc01-f3a1e398bf8f.png)
+
+
 
 
 
