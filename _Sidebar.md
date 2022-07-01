@@ -65,3 +65,9 @@
 
 
 
+### [Template](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Make-Solution-Template-Ready)
+* [Make Solution Template Ready](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Make-Solution-Template-Ready)
+* [Template Configuration](https://github.com/NeoSOFT-Technologies/rest-dot-net-core/wiki-6/Template-Configuration)
+* [Packing and installing the template](https://github.com/NeoSOFT-Technologies/rest-dot-net-core-6/wiki/Packing-and-installing-the-template)
+
+
