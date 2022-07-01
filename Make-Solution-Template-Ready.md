@@ -3,7 +3,7 @@ When you create a new .NET Core project with **dotnet new** command it is possib
 In order to convert our solution to template, we need to make some changes to our existing solution.
 
 ### Steps to make solution template-ready
-* Change solution, project and folder names to simpler ones like NeoCA
+* Change solution, project and folder names to simpler ones like NeoBoilerplate
 
 ![Solution, Projects and Folders name](https://user-images.githubusercontent.com/80379995/176878149-eb4904dc-b7bc-4dc3-887c-8efc7cfa204a.png)
 
