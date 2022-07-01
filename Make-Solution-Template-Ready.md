@@ -338,4 +338,4 @@ EndProject
 ```
 
 ## Reference project
-https://github.com/NeoSOFT-Technologies/netcore3-1-template/tree/main/Content
+https://github.com/NeoSOFT-Technologies/netcore6-0-template/tree/main/Content
