@@ -149,10 +149,10 @@ In order to convert our solution to template, we need to make some changes to ou
 ```
 2. IdentityExtensions.cs
 ```bash
-                        //#if (Database == "MSSQL")
-                    services.AddDbContext<IdentityDbContext>(
-                        options => options.UseSqlServer(configuration.GetConnectionString("IdentityConnectionString"),
-                        b => b.MigrationsAssembly(typeof(IdentityDbContext).Assembly.FullName)));
+            //#if (Database == "MSSQL")
+            services.AddDbContext<IdentityDbContext>(
+            options => options.UseSqlServer(configuration.GetConnectionString("IdentityConnectionString"),
+            b => b.MigrationsAssembly(typeof(IdentityDbContext).Assembly.FullName)));
             //#endif   
             //#if (Database == "PGSQL")
             services.AddDbContext<IdentityDbContext>(
